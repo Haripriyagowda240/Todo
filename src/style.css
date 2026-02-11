@@ -1,0 +1,11 @@
+#search
+{
+    width: 50%;
+    display: flex;
+}
+.list-group-item
+{
+    width: 50%;
+    display: flex;
+    justify-content: space-between;
+}
