@@ -1,0 +1,1 @@
+{"version":3,"file":"static/css/main.1256b8a8.css","mappings":"AAKA,yBAFI,YAAa,CADb,SAQJ,CALA,iBAII,6BACJ","sources":["style.css"],"sourcesContent":["#search\r\n{\r\n    width: 50%;\r\n    display: flex;\r\n}\r\n.list-group-item\r\n{\r\n    width: 50%;\r\n    display: flex;\r\n    justify-content: space-between;\r\n}"],"names":[],"ignoreList":[],"sourceRoot":""}
